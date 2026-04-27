@@ -1,3 +1,3 @@
-export const companyName = "{{COMPANY_NAME}}";
-export const companyTagline = "{{COMPANY_TAGLINE}}";
-export const mainLocationName = "{{MAIN_LOCATION_NAME}}";
+export const companyName = "Car Hire Glasgow";
+export const companyTagline = "Local hire made simple";
+export const mainLocationName = "Glasgow";

@@ -7,8 +7,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: '{{META_TITLE}}',
-  description: '{{META_DESCRIPTION}}',
+  title: 'Car Hire Glasgow | Reliable Vehicle Hire in Glasgow',
+  description: 'Car Hire Glasgow offers practical vehicle hire in Glasgow with easy booking, local support, and cars for moves, trips, and everyday journeys.',
   generator: 'v0.app',
 }
 
